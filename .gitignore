@@ -1,0 +1,32 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+service-account*.json
+credentials*.json
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# node
+node_modules/
+dist/
+.next/
+
+# model weights and caches (never commit)
+models/
+*.gguf
+*.safetensors
+*.bin
+
+# os / editors
+.DS_Store
+.idea/
+.vscode/
+*.log
