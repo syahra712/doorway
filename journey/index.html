@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Doorway · live journey</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo" aria-hidden="true">▯</span> Doorway</div>
+    <ol class="steps" id="steps" aria-label="Scenes"></ol>
+    <div class="live" id="live" role="status" aria-live="polite">
+      <span class="live-dot" aria-hidden="true"></span>
+      <span id="live-text">Starting stage…</span>
+    </div>
+  </header>
+
+  <main class="stage" id="stage" aria-live="polite"></main>
+
+  <section class="captionbar" aria-label="Subtitles">
+    <p class="fact" id="fact" role="status" hidden></p>
+    <p class="caption" id="caption" aria-live="polite"></p>
+    <div class="progress" aria-hidden="true"><div class="progress-fill" id="progress"></div></div>
+  </section>
+
+  <nav class="controls" id="controls" aria-label="Playback controls">
+    <button id="btn-prev" type="button" title="Previous scene (←)">← Prev</button>
+    <button id="btn-play" type="button" class="primary" title="Play / pause (Space)">▶ Play</button>
+    <button id="btn-next" type="button" title="Next scene (→)">Next →</button>
+    <button id="btn-reset" type="button" title="Fresh stage: new data, starts at DW-0001 (R)">↺ Reset</button>
+    <span class="hint">Space play/pause · ← → scenes · R reset · H hide controls</span>
+    <span class="state" id="play-state" role="status"></span>
+  </nav>
+
+  <div class="overlay" id="overlay" hidden><div class="overlay-box" id="overlay-text">Resetting stage…</div></div>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

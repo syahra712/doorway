@@ -11,15 +11,30 @@
   <a class="skip" href="#bookings-title">Skip to bookings</a>
 
   <header class="top">
-    <div class="brand">
-      <p class="product">Doorway <span class="sep" aria-hidden="true">·</span> owner dashboard</p>
-      <h1 id="biz-name">Café Lahore Brew</h1>
-      <p id="biz-address" class="muted"></p>
+    <div class="top-inner">
+      <div class="brand">
+        <p class="product">
+          <svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 21.5V7.5l8-2.5v16.5" fill="currentColor" opacity=".35"/><circle cx="14.5" cy="13" r="1.2" fill="currentColor"/></svg>
+          <span>Doorway</span><span class="sep" aria-hidden="true">·</span><span class="product-sub">Owner dashboard</span>
+        </p>
+        <h1 id="biz-name">Café Lahore Brew</h1>
+        <p class="meta"><span id="biz-address"></span><span id="biz-hours" class="hours"></span></p>
+      </div>
+      <p id="live" class="live" role="status" data-mode="connecting">
+        <span class="dot" aria-hidden="true"></span><span id="live-text">Connecting…</span>
+      </p>
     </div>
-    <p id="live" class="live" role="status" data-mode="connecting">
-      <span class="dot" aria-hidden="true"></span><span id="live-text">Connecting…</span>
-    </p>
   </header>
+
+  <!-- New-booking announcement. It expands in the page flow (pushing content down) so it never covers data. -->
+  <div id="toast-slot" class="toast-slot" data-open="false">
+    <div class="toast-clip">
+      <div id="toast" class="toast" role="status" aria-live="assertive" aria-atomic="true">
+        <svg class="toast-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor" opacity=".18"/><path d="M7 12.5l3.2 3.2L17.5 8.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div id="toast-text" class="toast-text"></div>
+      </div>
+    </div>
+  </div>
 
   <div id="error" class="error" role="alert" hidden></div>
 
@@ -28,22 +43,34 @@
       <h2 id="stats-title" class="visually-hidden">Today at a glance</h2>
       <ul class="stats">
         <li class="stat">
-          <span class="stat-label">Agent visits</span>
+          <span class="stat-head">
+            <svg class="stat-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7" width="16" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="9.5" cy="13" r="1.5" fill="currentColor"/><circle cx="14.5" cy="13" r="1.5" fill="currentColor"/><path d="M12 3v4M2 12v3M22 12v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span class="stat-label">Agent visits</span>
+          </span>
           <span class="stat-value" id="stat-visits">–</span>
           <span class="stat-note">tool calls by AI agents</span>
         </li>
-        <li class="stat">
-          <span class="stat-label">Bookings today</span>
+        <li class="stat stat-key">
+          <span class="stat-head">
+            <svg class="stat-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M9 15l2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="stat-label">Bookings today</span>
+          </span>
           <span class="stat-value" id="stat-today">–</span>
           <span class="stat-note" id="stat-today-note">received today</span>
         </li>
         <li class="stat">
-          <span class="stat-label">Guests</span>
+          <span class="stat-head">
+            <svg class="stat-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="17" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M17.5 14.5a4.5 4.5 0 0 1 4 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span class="stat-label">Guests</span>
+          </span>
           <span class="stat-value" id="stat-guests">–</span>
           <span class="stat-note">across all bookings</span>
         </li>
         <li class="stat">
-          <span class="stat-label">Success rate</span>
+          <span class="stat-head">
+            <svg class="stat-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 12.5l2.7 2.7L16 9.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="stat-label">Success rate</span>
+          </span>
           <span class="stat-value" id="stat-success">–</span>
           <span class="stat-note">agent calls that worked</span>
         </li>
@@ -52,15 +79,17 @@
 
     <div class="grid">
       <section class="panel" aria-labelledby="bookings-title">
-        <h2 id="bookings-title">Bookings by AI agents</h2>
-        <div class="table-wrap">
+        <div class="panel-head">
+          <h2 id="bookings-title">Bookings by AI agents</h2>
+          <span id="bookings-count" class="count"></span>
+        </div>
+        <div id="bookings-table" class="table-wrap">
           <table>
             <caption class="visually-hidden">Bookings made by AI agents, newest first</caption>
             <thead>
               <tr>
                 <th scope="col">Confirmation</th>
-                <th scope="col">Date</th>
-                <th scope="col">Time</th>
+                <th scope="col">When</th>
                 <th scope="col" class="num">Guests</th>
                 <th scope="col">Name</th>
                 <th scope="col">Booked by</th>
@@ -69,18 +98,27 @@
             <tbody id="bookings-body"></tbody>
           </table>
         </div>
-        <p id="bookings-empty" class="empty" hidden>No bookings yet. When an AI agent books a table, it appears here instantly.</p>
+        <div id="bookings-empty" class="empty" hidden>
+          <svg class="empty-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="10" width="34" height="31" rx="5" fill="none" stroke="currentColor" stroke-width="3"/><path d="M7 19h34M16 6v8M32 6v8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M24 25v10M19 30h10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+          <p class="empty-title">No AI bookings yet</p>
+          <p class="empty-text">When an AI agent books a table, it appears here instantly.</p>
+        </div>
       </section>
 
       <section class="panel" aria-labelledby="activity-title">
-        <h2 id="activity-title">Agent activity</h2>
+        <div class="panel-head">
+          <h2 id="activity-title">Agent activity</h2>
+          <span class="count">Latest first</span>
+        </div>
         <ol id="activity" class="feed" aria-label="Most recent agent tool calls, newest first"></ol>
-        <p id="activity-empty" class="empty" hidden>No agent has visited yet.</p>
+        <div id="activity-empty" class="empty" hidden>
+          <svg class="empty-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="14" width="32" height="24" rx="6" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="19" cy="26" r="2.5" fill="currentColor"/><circle cx="29" cy="26" r="2.5" fill="currentColor"/><path d="M24 6v8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+          <p class="empty-title">No agent visits yet</p>
+          <p class="empty-text">Every time an AI agent reads your info or checks a table, it shows up here live.</p>
+        </div>
       </section>
     </div>
   </main>
-
-  <div id="toast" class="toast" role="status" aria-live="assertive" aria-atomic="true" hidden></div>
 
   <script src="/app.js"></script>
 </body>

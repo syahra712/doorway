@@ -68,3 +68,16 @@ node scanner/scan.mjs http://127.0.0.1:8092/      # ~97/100, Actions 50/50, 4 MC
 ```
 
 Both servers bind 127.0.0.1 only.
+
+## Real-world scans (5 Dec 2026, venue Wi-Fi)
+| Site | Score | Actions | Notes |
+|---|---|---|---|
+| example.com | 14 | 0/50 | baseline static page |
+| foodpanda.pk | 23 | 0/50 | robots.txt blocks GPTBot; AI user-agent gets HTTP 403 |
+| opentable.com | 13 | 0/50 | blocks automated fetches (HTTP 403), so this reflects bot protection, not their partner APIs |
+| dominos.com.pk | 30 | 0/50 | ordering by phone (tel:) only, as far as an agent can see |
+| kfcpakistan.com | 41 | 0/50 | good structured content, no agent actions |
+| cloudflare.com | 50 | 5/50 | full marks on discovery and bot access; publishes an API catalog, no MCP tools |
+| Café Lahore Brew + Doorway | 97 | 50/50 | 4 MCP tools incl. book_table |
+
+Every scan finished in 1-6 s with no crashes. None of the real sites exposes an action an agent can complete.
