@@ -29,6 +29,10 @@ Built by **Team StellaNova** for the **Road to DevFest Karachi 2026 Buildathon**
 - [The solution](#-the-solution)
 - [Try it](#-try-it)
 - [How it works](#-how-it-works)
+
+https://github.com/user-attachments/assets/72c80cb5-72de-42e0-af54-4dd25552bc4b
+
+
 - [What we proved](#-what-we-proved)
 - [Run it yourself](#-run-it-yourself)
 - [The parts, one by one](#-the-parts-one-by-one)
