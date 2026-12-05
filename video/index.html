@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Doorway pitch video</title>
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+<script>document.documentElement.dataset.theme = (window.VIDEO_CONFIG && window.VIDEO_CONFIG.theme) || "devfest";</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="door" viewBox="0 0 100 100">
+    <rect x="17" y="7" width="66" height="86" rx="9" fill="none" stroke="var(--teal)" stroke-width="7"/>
+    <path d="M29 13 L67 24 L67 88 L29 93 Z" fill="var(--teal)"/>
+    <circle cx="58" cy="57" r="4.2" fill="var(--bg)"/>
+  </symbol>
+</svg>
+
+<div id="stage">
+  <div id="bg1"></div><div id="bg2"></div><div id="grid"></div>
+
+  <!-- 1. Title -->
+  <section class="scene" id="s-title">
+    <svg class="doorlogo" id="t-logo" style="top:214px;width:200px;height:200px;margin-left:-100px"><use href="#door"/></svg>
+    <div class="center" id="t-word">Doorway</div>
+    <div class="center" id="t-tag">from being <b>read</b> by AI to being <b class="t">used</b> by AI agents</div>
+    <div class="center" id="t-event">DevFest GDG Karachi 2026 · Buildathon</div>
+  </section>
+
+  <!-- 2. Hook -->
+  <section class="scene" id="s-hook">
+    <div class="panel chat" id="h-chat" style="left:150px;top:150px;width:760px;height:700px">
+      <div class="ptitle"><span class="dot3"><i></i><i></i><i></i></span> AI assistant</div>
+      <div class="body">
+        <div class="bubble user" id="h-user" style="top:26px"></div>
+        <div class="status" id="h-status" style="top:168px"><span class="spin"></span><span id="h-stext"></span></div>
+        <div class="bubble ai" id="h-ai" style="top:160px">I couldn't book this online. Café Lahore Brew only takes bookings by phone or WhatsApp.<br><br>Please call them on +92 00 0000 0000.</div>
+      </div>
+    </div>
+    <div class="panel site" id="h-site" style="left:1010px;top:150px;width:760px;height:700px">
+      <div class="bar"><span class="dot3"><i style="background:#cbbfa9"></i><i style="background:#cbbfa9"></i><i style="background:#cbbfa9"></i></span><div class="url">Café Lahore Brew: official website</div></div>
+      <div class="hero"><div class="n">Café Lahore Brew</div><div class="d">Specialty coffee and desi breakfast café in Gulberg III, Lahore.</div></div>
+      <div class="cont">
+        <div><b>Open daily</b> 12:00 – 23:00</div>
+        <div style="margin-top:8px">Main Boulevard, Gulberg III, Lahore</div>
+        <div style="margin-top:22px">To book a table, call or message us:</div>
+        <span class="btn call">📞 Call +92 00 0000 0000</span><span class="btn wa">💬 WhatsApp</span>
+        <div class="fict">Fictional demo business · sample number</div>
+      </div>
+      <div id="h-scan"></div>
+      <div id="h-ring" style="left:26px;top:410px;width:652px;height:98px"></div>
+      <div id="h-lost"><div class="x">✕</div><div class="a">Table for 4 at 20:00: lost</div><div class="b">The café will never know it happened</div></div>
+    </div>
+  </section>
+
+  <!-- 3. Problem -->
+  <section class="scene" id="s-prob">
+    <div id="p-a" class="abs" style="inset:0">
+      <h1 class="head">From ten blue links to agents that <em>act for you</em></h1>
+      <div class="panel" id="pa-links" style="left:150px;top:260px;width:640px;height:560px">
+        <div class="ptitle"><span class="dot3"><i></i><i></i><i></i></span> Search results</div>
+        <div id="pa-rows"></div>
+      </div>
+      <svg class="abs" id="pa-arrow" style="left:850px;top:490px" width="220" height="100" viewBox="0 0 220 100"><path d="M10 50 H190 M150 14 L196 50 L150 86" fill="none" stroke="var(--teal)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="abs" id="pa-agent" style="left:1130px;top:260px;width:640px;height:560px">
+        <div class="orb" style="left:210px;top:170px;width:220px;height:220px;font-size:34px">AI agent</div>
+        <div class="act" id="pa-act0">Book</div><div class="act" id="pa-act1">Order</div><div class="act" id="pa-act2">Schedule</div><div class="act" id="pa-act3">Pay</div>
+      </div>
+    </div>
+    <div id="p-b" class="abs" style="inset:0">
+      <h1 class="head">Small businesses run on <em>phone calls and WhatsApp</em></h1>
+      <div class="panel biz" style="left:120px"><div class="e">☕</div><div class="n">Cafés</div><div class="c">📞 Phone · 💬 WhatsApp</div><div class="badge ok">AI can read it ✓</div><div class="badge no">AI can't book it ✕</div></div>
+      <div class="panel biz" style="left:550px"><div class="e">💇</div><div class="n">Salons</div><div class="c">📞 Phone · 💬 WhatsApp</div><div class="badge ok">AI can read it ✓</div><div class="badge no">AI can't book it ✕</div></div>
+      <div class="panel biz" style="left:980px"><div class="e">🩺</div><div class="n">Clinics</div><div class="c">📞 Phone · 💬 WhatsApp</div><div class="badge ok">AI can read it ✓</div><div class="badge no">AI can't book it ✕</div></div>
+      <div class="panel biz" style="left:1410px"><div class="e">📚</div><div class="n">Tutors</div><div class="c">📞 Phone · 💬 WhatsApp</div><div class="badge ok">AI can read it ✓</div><div class="badge no">AI can't book it ✕</div></div>
+    </div>
+    <div id="p-c" class="abs" style="inset:0">
+      <h1 class="head">Big chains will integrate. <em>Millions can't.</em></h1>
+      <div class="coltitle" id="pc-t1" style="left:150px;top:270px">Big chains</div>
+      <div class="chain" style="top:350px"><span class="tick" style="width:38px;height:38px;font-size:22px">✓</span>Own engineers</div>
+      <div class="chain" style="top:470px"><span class="tick" style="width:38px;height:38px;font-size:22px">✓</span>Own APIs</div>
+      <div class="chain" style="top:590px"><span class="tick" style="width:38px;height:38px;font-size:22px">✓</span>Agent integrations</div>
+      <div class="coltitle" id="pc-t2" style="left:760px;top:270px">Millions of small businesses</div>
+      <div id="pc-dots"></div>
+      <div class="colsub" id="pc-sub" style="left:760px;top:812px;color:var(--red);font-weight:650">Invisible to the next generation of customers</div>
+    </div>
+  </section>
+
+  <!-- 4. The gap is real -->
+  <section class="scene" id="s-gap">
+    <h1 class="head">Can AI agents <em>use</em> these websites?</h1>
+    <div class="chip amber abs" id="g-date" style="right:120px;top:126px">Scanned 5 Dec 2026</div>
+    <div id="g-cmd"><b>$</b> <span id="g-cmdt"></span></div>
+    <div id="g-table">
+      <div class="grow hd" style="top:0"><div class="c1">Site</div><div class="c2">Agent-readiness (0–100)</div><div class="c3">Actions</div><div class="c4" style="font-size:22px;color:inherit">What the scanner found</div></div>
+      <div id="g-col"></div>
+    </div>
+    <div id="g-call">None of the real sites exposes an action an agent can complete.</div>
+    <div id="g-note">Actions (book, order over MCP) carry 50 of the 100 points</div>
+  </section>
+
+  <!-- 5. Solution -->
+  <section class="scene" id="s-sol">
+    <h1 class="head">A door for AI agents, for <em>any small business</em></h1>
+    <svg class="wires" id="so-wires"></svg>
+    <div class="panel site" id="so-site" style="left:150px;top:350px;width:460px;height:290px">
+      <div class="bar" style="height:44px;font-size:17px"><span class="dot3"><i style="background:#cbbfa9"></i><i style="background:#cbbfa9"></i><i style="background:#cbbfa9"></i></span><div class="url" style="padding:5px 12px">The café's website</div></div>
+      <div class="hero" style="height:96px;padding:22px 26px"><div class="n" style="font-size:34px">Café Lahore Brew</div></div>
+      <div class="cont" style="padding:24px 26px;font-size:30px;font-weight:750">Stays exactly as it is <span style="color:#116b33">✓</span></div>
+    </div>
+    <div class="panel" id="so-profile" style="left:100px;top:270px;width:500px;height:520px">
+      <div class="ptitle">Business profile<span class="tag">cafe-lahore-brew.json</span></div>
+      <div class="kv"><span>Hours</span><span>12:00–23:00</span></div>
+      <div class="kv"><span>Last booking</span><span>22:00</span></div>
+      <div class="kv"><span>Slot length</span><span>30 min</span></div>
+      <div class="kv"><span>Seats per slot</span><span>20</span></div>
+      <div class="kv"><span>Max party size</span><span>12</span></div>
+      <div class="kv"><span>Menu</span><span>6 items (PKR)</span></div>
+      <div class="muted" style="padding:20px 26px;font-size:23px">The only thing the owner fills in</div>
+    </div>
+    <div class="abs" id="so-door" style="left:750px;top:310px;width:240px;height:360px">
+      <div class="abs" style="inset:0;border:10px solid var(--teal);border-radius:22px;background:radial-gradient(circle at 50% 60%, rgba(var(--acc),.55), rgba(var(--acc),.08) 75%)"></div>
+      <div class="abs" id="so-leaf" style="left:10px;top:10px;width:220px;height:340px;background:linear-gradient(90deg,var(--teal2),var(--teal));border-radius:12px;transform-origin:0 50%"><div class="abs" style="right:24px;top:160px;width:20px;height:20px;border-radius:50%;background:var(--bg)"></div></div>
+    </div>
+    <div class="abs" id="so-dlab" style="left:670px;top:716px;width:400px;text-align:center;font-size:34px;font-weight:780">Doorway runtime</div>
+    <div class="abs" id="so-wk" style="left:670px;top:772px;width:400px;text-align:center"><span class="chip mono" style="font-size:22px">/.well-known/mcp.json</span></div>
+    <div id="so-tools"></div>
+    <div class="abs" id="so-mcp" style="left:1130px;top:736px;width:430px;text-align:center"><span class="chip" style="font-size:23px;white-space:nowrap">MCP · open standard for tool calls</span></div>
+    <div class="agentbox" style="top:296px">Gemini</div><div class="agentbox" style="top:404px">Claude</div><div class="agentbox" style="top:512px">ChatGPT</div><div class="agentbox" style="top:620px">ADK agents</div>
+    <div class="abs muted" id="so-any" style="left:1600px;top:716px;width:300px;text-align:center;font-size:23px">Any MCP-capable agent</div>
+    <div id="so-parts"></div>
+  </section>
+
+  <!-- 6. Demo -->
+  <section class="scene" id="s-demo">
+    <h1 class="head">Same café. Same request. <em>Doorway on.</em></h1>
+    <div class="panel chat" id="d-chat" style="left:60px;top:230px;width:600px;height:630px">
+      <div class="ptitle"><span class="dot3"><i></i><i></i><i></i></span> AI assistant</div>
+      <div class="body">
+        <div class="bubble user" id="d-user" style="top:26px"></div>
+        <div class="status" id="d-status" style="top:178px"><span class="spin"></span><span id="d-stext"></span></div>
+        <div class="bubble ai" id="d-ai" style="top:170px"><span id="d-aitext"></span><br><br>Confirmation <span class="conf" id="d-conf" style="font-size:40px">DW-0001</span></div>
+      </div>
+    </div>
+    <div class="panel" id="d-stream" style="left:690px;top:230px;width:580px;height:630px">
+      <div class="ptitle">Tool calls over MCP<span class="tag">agent ⇄ Doorway</span></div>
+      <div class="stream" id="d-b0" style="top:90px"><div class="rq">→ tools/list</div><div class="rs">← 4 tools</div></div>
+      <div class="stream" id="d-b1" style="top:172px"><div class="rq">→ get_business_info</div><div class="rs" id="d-r1"></div></div>
+      <div class="stream" id="d-b2" style="top:254px"><div class="rq">→ check_availability</div><div class="arg" id="d-a2"></div><div class="rs" id="d-r2"></div></div>
+      <div class="stream" id="d-b3" style="top:394px"><div class="rq">→ book_table</div><div class="arg" id="d-a3"></div><div class="rs" id="d-r3"></div></div>
+      <div class="abs muted" id="d-foot" style="left:24px;right:24px;top:556px;font-size:22px;border-top:1px solid var(--line);padding-top:16px">Every rule is checked by Doorway, not by the AI</div>
+    </div>
+    <div class="panel dash" id="d-dash" style="left:1300px;top:230px;width:560px;height:630px">
+      <div class="top"><span>Café Lahore Brew · Owner</span><span class="live"><i id="d-live"></i>Live</span></div>
+      <div class="sec">Bookings by AI agents</div>
+      <div class="card"><div class="empty" id="d-empty">No bookings yet</div>
+        <div class="brow" id="d-brow"><div><div class="id">DW-0001</div><div class="by">by AI assistant</div></div><div style="margin-left:auto;text-align:right"><b id="d-who"></b><br><span id="d-when"></span></div></div></div>
+      <div class="sec">Agent visits</div>
+      <div class="card"><div class="empty" id="d-visits" style="font-family:var(--mono);font-size:20px;line-height:1.6"></div></div>
+      <div class="toast" id="d-toast"><div class="tt">New booking <span>DW-0001</span></div><div class="ts" id="d-toastsub"></div></div>
+    </div>
+  </section>
+
+  <!-- 7. Rules -->
+  <section class="scene" id="s-rules">
+    <h1 class="head">The rules live in <em>our code</em>, not in the AI</h1>
+    <div id="r-list"></div>
+    <div id="r-count">0/18</div>
+    <div id="r-lab">automated checks pass<br><span class="mono" style="font-size:24px">node runtime/selftest.mjs</span></div>
+    <div id="r-cells"></div>
+  </section>
+
+  <!-- 8. Gauge -->
+  <section class="scene" id="s-gauge">
+    <h1 class="head">Agent-readiness: <em>from 14 to 97</em></h1>
+    <svg class="abs" style="left:180px;top:270px" width="800" height="460" viewBox="0 0 800 460">
+      <path d="M 80 420 A 320 320 0 0 1 720 420" fill="none" stroke="var(--track)" stroke-width="46" stroke-linecap="round"/>
+      <path id="ga-arc" d="M 80 420 A 320 320 0 0 1 720 420" fill="none" stroke="var(--red)" stroke-width="46" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/>
+    </svg>
+    <div id="ga-num">14</div>
+    <div id="ga-grade"></div>
+    <div class="abs" id="ga-sw" style="left:400px;top:814px;width:360px;height:62px;font-size:32px;font-weight:700;line-height:62px">Doorway
+      <div class="switch" id="ga-switch" style="left:150px;top:0"><i id="ga-knob"></i></div><span class="abs" id="ga-on" style="left:290px">off</span></div>
+    <div class="panel cmp" id="ga-c1" style="top:290px"><div class="cn">Plain café website</div><div class="cs" style="color:var(--red)">14<small>/100</small></div><div class="ca"><span class="pill red">Actions 0/50</span><br><br>invisible to agents</div></div>
+    <div class="panel cmp" id="ga-c2" style="top:530px"><div class="cn">Café Lahore Brew + Doorway</div><div class="cs" style="color:var(--green)">97<small>/100</small></div><div class="ca"><span class="pill green">Actions 50/50</span><br><br>4 MCP tools incl. book_table</div></div>
+  </section>
+
+  <!-- 9. Under the hood -->
+  <section class="scene" id="s-hood">
+    <h1 class="head">Under the hood: <em>the real exchange</em></h1>
+    <div class="abs" id="u-strip" style="left:60px;top:204px;display:flex;gap:18px;align-items:center">
+      <span class="mono muted" style="font-size:24px">tools/list →</span>
+    </div>
+    <div class="panel" id="u-req" style="left:60px;top:296px;width:540px;height:236px"><div class="ptitle" style="padding:14px 22px;font-size:22px">Agent → café<span class="tag">tools/call</span></div><div class="code" id="u-req-c"></div></div>
+    <div class="panel" id="u-res" style="left:60px;top:548px;width:540px;height:270px"><div class="ptitle" style="padding:14px 22px;font-size:22px">Café → agent<span class="tag">reply</span></div><div class="code" id="u-res-c"></div></div>
+    <div class="panel" id="u-rec" style="left:620px;top:296px;width:556px;height:460px"><div class="ptitle" style="padding:14px 22px;font-size:22px">Saved<span class="tag">runtime/data/bookings.json</span></div><div class="code" id="u-rec-c"></div></div>
+    <div class="panel" id="u-log" style="left:1196px;top:296px;width:664px;height:494px"><div class="ptitle" style="padding:14px 22px;font-size:22px">Logged<span class="tag">runtime/data/agent-calls.jsonl</span></div><div class="code" id="u-log-c" style="font-size:17px"></div></div>
+    <div id="u-call">The start of analytics: how AI agents see your business</div>
+    <div class="abs muted" id="u-src" style="left:620px;top:776px;width:556px;font-size:20px;text-align:center;white-space:nowrap"></div>
+  </section>
+
+  <!-- 10. Mesh -->
+  <section class="scene" id="s-mesh">
+    <h1 class="head">Mesh: our AI features on <em>machines we already own</em></h1>
+    <div class="panel micard" id="mi-1" style="left:160px"><div class="mt">Bookings <span class="chip green" style="font-size:22px">no AI needed</span></div>
+      <div class="mbig">Plain code</div><div class="ml">Doorway's server checks every rule itself.<br>Exact every time.</div></div>
+    <div class="panel micard" id="mi-2" style="left:1000px"><div class="mt">Our own AI features</div>
+      <div class="mchips"><span class="chip">📷 Menu photo → profile</span><span class="chip">📊 Owner insights</span><span class="chip">💬 WhatsApp replies</span></div>
+      <div class="mf">shouldn't need a cloud bill</div></div>
+    <svg class="wires" id="m-wires"></svg>
+    <div id="m-dots"></div>
+    <div class="node" id="m-src" style="left:50px;top:400px;width:350px;height:120px"><div class="nn">AI requests</div><div class="ns">menu photos, insights, replies</div></div>
+    <div class="node" id="m-sch" style="left:610px;top:380px;width:410px;height:160px"><div class="nn">Mesh scheduler</div><div class="ns">shares requests across machines,<br>skips one that fails</div></div>
+    <div class="node" id="m-n0" style="left:1250px;top:250px;width:560px;height:150px"><div class="nn">MacBook · Apple M5</div><div class="ns">open Gemma model, local</div><div class="nc" id="m-c0">0</div><div class="st" id="m-s0"></div></div>
+    <div class="node" id="m-n1" style="left:1250px;top:440px;width:560px;height:150px"><div class="nn">MacBook Air · Apple M4</div><div class="ns">open Gemma model, local</div><div class="nc" id="m-c1">0</div><div class="st" id="m-s1"></div></div>
+    <div class="node" id="m-n2" style="left:1250px;top:630px;width:560px;height:150px"><div class="nn">☁️ Gemini free tier</div><div class="ns">backup when no laptop answers</div><div class="st" id="m-s2"></div></div>
+    <div id="m-res"><div id="m-r1">Two laptops: <b>12/12</b> answered in <b>1.7</b> s, split <b>6</b> / <b>6</b></div><div id="m-r2" style="margin-top:14px">One switched off: <b>16/16</b> still answered</div><div id="m-r3" style="margin-top:14px">Gemini fallback, tested separately: answered in <b>3.2</b> s</div></div>
+  </section>
+
+  <!-- 11. Why now / business / next -->
+  <section class="scene" id="s-why">
+    <h1 class="head">Why now, the business, <em>the next 12 months</em></h1>
+    <div class="panel wcard" id="w-1" style="left:120px"><div class="wt">Why now</div>
+      <div class="wi" style="top:130px">Assistants just gained the ability to act</div>
+      <div class="wi" style="top:250px">The standards (MCP, agent cards) have only now appeared</div>
+      <div class="wi" style="top:410px">The default door for local businesses wins the long tail</div></div>
+    <div class="panel wcard" id="w-2" style="left:690px"><div class="wt">Business <span class="chip amber" style="font-size:22px">plan</span></div>
+      <div class="wi" style="top:130px">Scanner: free, brings businesses in</div>
+      <div class="wi" style="top:250px">Doorway: a small monthly fee per business</div>
+      <div class="wi" style="top:370px">Aim: cheaper than one lost booking a week</div>
+      <div class="wf">A plan, not tested pricing</div></div>
+    <div class="panel wcard" id="w-3" style="left:1260px"><div class="wt">Next 12 months</div>
+      <div class="wi" style="top:130px">First cohort: cafés, salons and clinics in Karachi and Lahore</div>
+      <div class="wi" style="top:290px">Then WhatsApp hand-off</div>
+      <div class="wi" style="top:380px">Then payments</div></div>
+  </section>
+
+  <!-- 12. Closing -->
+  <section class="scene" id="s-close">
+    <svg class="doorlogo" id="c-logo" style="top:96px;width:160px;height:160px;margin-left:-80px"><use href="#door"/></svg>
+    <div class="center" id="c-word">Doorway</div>
+    <div class="center" id="c-team">We're <b id="c-names"></b></div>
+    <div class="center" id="c-members"></div>
+    <div class="center" id="c-line">Building the door through which AI agents reach every local business.</div>
+    <div class="center" id="c-stats">
+      <div class="stat"><b>14 → 97</b><span>agent-readiness score</span></div>
+      <div class="stat"><b>18/18</b><span>booking-rule tests pass</span></div>
+      <div class="stat"><b>DW-0003</b><span>booked end to end by Gemini</span></div>
+      <div class="stat"><b>16/16</b><span>answered with one laptop off</span></div>
+    </div>
+    <div class="center" id="c-foot">Numbers from our own test runs on 5 Dec 2026 · Café Lahore Brew is a fictional demo business</div>
+  </section>
+
+  <div id="brand"><svg><use href="#door"/></svg>Doorway</div>
+  <div id="chapter"></div>
+  <div id="sub"><div id="subbox"></div></div>
+  <div id="progress"></div>
+</div>
+
+<script src="data/artifacts.js"></script>
+<script src="data/voice-timing.js"></script>
+<script src="subs.js"></script>
+<script src="timeline.js"></script>
+</body>
+</html>

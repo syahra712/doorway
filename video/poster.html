@@ -1,0 +1,43 @@
+<!doctype html>
+<!-- Poster (thumbnail) for the pitch video: the title card with a play button. 1280x720.
+     Make the PNG:  see "Web copy and poster" in README.md -->
+<html lang="en" data-theme="devfest">
+<head>
+<meta charset="utf-8">
+<title>Doorway pitch video poster</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  #stage { transform: scale(.6666667); }
+  #bg1 { left: -420px; top: -380px; } #bg2 { left: 900px; top: 180px; }
+  #p-brand { position: absolute; left: 0; right: 0; top: 96px; display: flex; justify-content: center; align-items: center; gap: 44px; }
+  #p-brand svg { width: 190px; height: 190px; }
+  #p-word { font-size: 190px; font-weight: 800; letter-spacing: -5px; line-height: 1; }
+  #p-play { position: absolute; left: 960px; top: 540px; width: 250px; height: 250px; margin: -125px 0 0 -125px; border-radius: 50%;
+    background: var(--teal); box-shadow: 0 0 0 22px rgba(var(--acc), .16), 0 0 0 48px rgba(var(--acc), .07), 0 24px 60px rgba(var(--acc), .35); }
+  #p-play svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  #p-tag { top: 760px; font-size: 58px; font-weight: 500; color: var(--muted); }
+  #p-tag b { color: var(--text); font-weight: 700; } #p-tag b.t { color: var(--teal); }
+  #p-event { top: 872px; font-size: 32px; letter-spacing: 5px; text-transform: uppercase; color: var(--dim); font-weight: 600; }
+  #p-len { top: 960px; font-size: 30px; font-weight: 600; color: var(--muted); }
+  #p-bar { position: absolute; left: 0; right: 0; bottom: 0; height: 12px; background: var(--progress); }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="door" viewBox="0 0 100 100">
+    <rect x="17" y="7" width="66" height="86" rx="9" fill="none" stroke="var(--teal)" stroke-width="7"/>
+    <path d="M29 13 L67 24 L67 88 L29 93 Z" fill="var(--teal)"/>
+    <circle cx="58" cy="57" r="4.2" fill="var(--bg)"/>
+  </symbol>
+</svg>
+<div id="stage">
+  <div id="bg1"></div><div id="bg2"></div><div id="grid"></div>
+  <div id="p-brand"><svg><use href="#door"/></svg><div id="p-word">Doorway</div></div>
+  <div id="p-play"><svg viewBox="0 0 100 100"><path d="M40 29 L72 50 L40 71 Z" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"/></svg></div>
+  <div class="center" id="p-tag">from being <b>read</b> by AI to being <b class="t">used</b> by AI agents</div>
+  <div class="center" id="p-event">DevFest GDG Karachi 2026 · Buildathon</div>
+  <div class="center" id="p-len">Watch the pitch · 3 min 39 s</div>
+  <div id="p-bar"></div>
+</div>
+</body>
+</html>

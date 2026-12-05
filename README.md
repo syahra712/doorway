@@ -79,10 +79,21 @@ We checked. Our Scanner gave six well-known websites a score out of 100. Some bl
 
 ## 🎬 Try it
 
+<div align="center">
+
+<a href="https://github.com/syahra712/doorway/raw/main/site/media/doorway-pitch.mp4" title="Watch the 3-minute pitch video">
+  <img src="docs/assets/video-poster.png" alt="Watch the Doorway pitch video (3 min 39 s)" width="85%"/>
+</a>
+
+<sub>▶ <b>Watch the 3-minute pitch</b> · 1080p with narration and subtitles</sub>
+
+</div>
+
+
 | | |
 |---|---|
 | 🌐 **Live site** | *Render link, added after deploy.* The landing page and an interactive **simulation**: a replay of a real recorded run of our system. |
-| 🎥 **Pitch video** | 3-minute animated pitch, embedded on the live site (`video/` renders it). |
+| 🎥 **Pitch video** | [Watch it](https://github.com/syahra712/doorway/raw/main/site/media/doorway-pitch.mp4) (3 min 39 s, narrated). Also on the live site; rendered by [`video/`](video). |
 | 🖥️ **Live demo (on our laptop)** | `node journey/server.mjs`, then open http://127.0.0.1:8100/?auto=1. The real system plays the whole story in one click. |
 
 ---
