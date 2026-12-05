@@ -52,7 +52,7 @@ In our test, two laptops split twelve requests evenly, and answered sixteen out 
 "Why now: assistants just gained the ability to act, and the standards (MCP, agent cards) have only now appeared. Whoever becomes the default door for local businesses wins the long tail.
 The Scanner is free and brings businesses in. Doorway is a small monthly fee per business, cheaper than one lost booking a week.
 Next twelve months: a first cohort of cafés, salons and clinics in Karachi and Lahore, then WhatsApp hand-off and payments.
-We're [team names]. We're building the door through which AI agents reach every local business."
+We're StellaNova: Syed Ahnaf Raza, Memoona Iqbal, Hamza Mairaj, Sara Shahid, Umme-Ruman and Manal. We're building the door through which AI agents reach every local business."
 
 ---
 

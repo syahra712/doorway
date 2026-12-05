@@ -9,7 +9,7 @@ function el(tag, cls, children) {
 }
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 // Team names for the final card: edit this one line.
-const TEAM = "[Team names]";
+const TEAM = "StellaNova: Syed Ahnaf Raza, Memoona Iqbal, Hamza Mairaj, Sara Shahid, Umme-Ruman and Manal";
 const QS = new URLSearchParams(location.search);
 const PACE = Number(QS.get("pace")) || 1;      // ?pace=0.5 halves every timing (rehearsal)
 const AUTO = QS.get("auto") === "1";           // ?auto=1 starts playing on load and hides the controls

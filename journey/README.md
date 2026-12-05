@@ -48,9 +48,9 @@ The **LIVE · brain: …** badge shows which brain the agent used (Gemini or loc
 | 9 | Under the hood | 0:20 | MCP `tools/list` on 8788 with the SDK client (list only, never a tool call); the `book_table` arguments and result captured in scene 8; `bookings.json` (phone stripped) and the last lines of `agent-calls.jsonl` read from this run's temp dir |
 | 10 | Mesh | 0:20 | `python3 journey/mesh_trace.py` (see below) |
 | 11 | Why now · Business (our plan) · Next 12 months | 0:14 | script wording; business numbers are a plan, labelled so |
-| 12 | Results card: this run's numbers, "[Team names]", "Real system, no mock-ups" | 0:07, stays | built from scenes 4, 6–8, 10 of this run; "not run" if a scene was skipped |
+| 12 | Results card: this run's numbers, the team line, "Real system, no mock-ups" | 0:07, stays | built from scenes 4, 6–8, 10 of this run; "not run" if a scene was skipped |
 
-Team names: edit the one line `const TEAM = "[Team names]";` at the top of `journey/app.js`.
+Team names: edit the one line `const TEAM = "…";` at the top of `journey/app.js`.
 
 **The gap is real (scene 5) uses recorded numbers**, copied exactly from the "Real-world scans (5 Dec 2026, venue Wi-Fi)" table in `scanner/README.md` and labelled "Scanned 5 Dec 2026 · recorded results, not a live scan". Scanning public sites live on stage is slow and flaky on venue Wi-Fi. The café + Doorway row is left out there because scene 7 shows it live.
 
