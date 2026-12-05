@@ -30,3 +30,10 @@ models/
 .idea/
 .vscode/
 *.log
+
+# vendored binaries and PoC logs (never commit)
+mesh/vendor/
+mesh/poc/logs/
+
+# runtime data (bookings, agent call logs)
+runtime/data/

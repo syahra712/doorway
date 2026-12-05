@@ -1,0 +1,18 @@
+{
+  "id": "cafe-lahore-brew",
+  "name": "Café Lahore Brew",
+  "description": "Specialty coffee and desi breakfast café in Gulberg III, Lahore.",
+  "address": "Main Boulevard, Gulberg III, Lahore",
+  "timezone": "Asia/Karachi",
+  "hours": { "open": "12:00", "close": "23:00", "last_booking": "22:00" },
+  "booking": { "slot_minutes": 30, "max_guests_per_slot": 20, "max_party_size": 12 },
+  "currency": "PKR",
+  "menu": [
+    { "item": "Karak Chai", "price": 350 },
+    { "item": "Cappuccino", "price": 650 },
+    { "item": "Iced Spanish Latte", "price": 850 },
+    { "item": "Halwa Puri Platter", "price": 1200 },
+    { "item": "Chicken Club Sandwich", "price": 1150 },
+    { "item": "Nutella Paratha", "price": 750 }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "doorway",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Make small businesses bookable by AI agents",
+  "type": "module",
+  "scripts": {
+    "site": "node demo/serve-site.mjs",
+    "runtime": "node runtime/mcp-server.mjs",
+    "demo:before": "node agent/demo.mjs before",
+    "demo:after": "node agent/demo.mjs after"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@google/genai": "^3.7.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}

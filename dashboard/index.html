@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Doorway · Owner dashboard</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="skip" href="#bookings-title">Skip to bookings</a>
+
+  <header class="top">
+    <div class="brand">
+      <p class="product">Doorway <span class="sep" aria-hidden="true">·</span> owner dashboard</p>
+      <h1 id="biz-name">Café Lahore Brew</h1>
+      <p id="biz-address" class="muted"></p>
+    </div>
+    <p id="live" class="live" role="status" data-mode="connecting">
+      <span class="dot" aria-hidden="true"></span><span id="live-text">Connecting…</span>
+    </p>
+  </header>
+
+  <div id="error" class="error" role="alert" hidden></div>
+
+  <main>
+    <section aria-labelledby="stats-title">
+      <h2 id="stats-title" class="visually-hidden">Today at a glance</h2>
+      <ul class="stats">
+        <li class="stat">
+          <span class="stat-label">Agent visits</span>
+          <span class="stat-value" id="stat-visits">–</span>
+          <span class="stat-note">tool calls by AI agents</span>
+        </li>
+        <li class="stat">
+          <span class="stat-label">Bookings today</span>
+          <span class="stat-value" id="stat-today">–</span>
+          <span class="stat-note" id="stat-today-note">received today</span>
+        </li>
+        <li class="stat">
+          <span class="stat-label">Guests</span>
+          <span class="stat-value" id="stat-guests">–</span>
+          <span class="stat-note">across all bookings</span>
+        </li>
+        <li class="stat">
+          <span class="stat-label">Success rate</span>
+          <span class="stat-value" id="stat-success">–</span>
+          <span class="stat-note">agent calls that worked</span>
+        </li>
+      </ul>
+    </section>
+
+    <div class="grid">
+      <section class="panel" aria-labelledby="bookings-title">
+        <h2 id="bookings-title">Bookings by AI agents</h2>
+        <div class="table-wrap">
+          <table>
+            <caption class="visually-hidden">Bookings made by AI agents, newest first</caption>
+            <thead>
+              <tr>
+                <th scope="col">Confirmation</th>
+                <th scope="col">Date</th>
+                <th scope="col">Time</th>
+                <th scope="col" class="num">Guests</th>
+                <th scope="col">Name</th>
+                <th scope="col">Booked by</th>
+              </tr>
+            </thead>
+            <tbody id="bookings-body"></tbody>
+          </table>
+        </div>
+        <p id="bookings-empty" class="empty" hidden>No bookings yet. When an AI agent books a table, it appears here instantly.</p>
+      </section>
+
+      <section class="panel" aria-labelledby="activity-title">
+        <h2 id="activity-title">Agent activity</h2>
+        <ol id="activity" class="feed" aria-label="Most recent agent tool calls, newest first"></ol>
+        <p id="activity-empty" class="empty" hidden>No agent has visited yet.</p>
+      </section>
+    </div>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="assertive" aria-atomic="true" hidden></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
