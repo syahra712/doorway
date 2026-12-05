@@ -42,7 +42,7 @@ The repo root has a `render.yaml` Blueprint (static site named `doorway`, publis
 
 **B. Blueprint**: Render → **New → Blueprint** → pick the repo. It reads `render.yaml` and creates the static site with its headers.
 
-After the first deploy, note the real URL. If it is not `https://doorway.onrender.com/`, replace that URL in `index.html` (the `canonical`, `og:url`, `og:image` and `twitter:image` tags) so link previews show the image.
+After the first deploy, note the real URL. If it is not `https://syahra712.github.io/doorway/`, replace that URL in `index.html` (the `canonical`, `og:url`, `og:image` and `twitter:image` tags) so link previews show the image.
 
 The MP4: GitHub rejects files over 100 MB and warns above 50 MB, and Render serves what is in the repo. Keep the final video small (for example 1080p H.264 at a moderate bitrate, `+faststart` so it starts playing before it is fully downloaded).
 

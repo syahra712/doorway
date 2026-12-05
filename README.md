@@ -18,7 +18,11 @@ an agent can find the business, understand it, check availability and **book**, 
 
 Built by **Team StellaNova** for the **Road to DevFest Karachi 2026 Buildathon**.
 
-[**Live site**](#-try-it) · [**Pitch video**](#-try-it) · [**How it works**](#-how-it-works) · [**Run it in 5 minutes**](#-run-it-yourself) · [**Proof**](#-what-we-proved)
+<a href="https://syahra712.github.io/doorway/"><img alt="Open the live demo" src="https://img.shields.io/badge/%E2%96%B6%20LIVE%20DEMO-syahra712.github.io%2Fdoorway-f29e38?style=for-the-badge"/></a>
+
+🌐 **Live site: https://syahra712.github.io/doorway/**
+
+[**Live site**](https://syahra712.github.io/doorway/) · [**Pitch video**](#-try-it) · [**How it works**](#-how-it-works) · [**Run it in 5 minutes**](#-run-it-yourself) · [**Proof**](#-what-we-proved)
 
 </div>
 
@@ -29,10 +33,6 @@ Built by **Team StellaNova** for the **Road to DevFest Karachi 2026 Buildathon**
 - [The solution](#-the-solution)
 - [Try it](#-try-it)
 - [How it works](#-how-it-works)
-
-https://github.com/user-attachments/assets/72c80cb5-72de-42e0-af54-4dd25552bc4b
-
-
 - [What we proved](#-what-we-proved)
 - [Run it yourself](#-run-it-yourself)
 - [The parts, one by one](#-the-parts-one-by-one)
@@ -85,19 +85,19 @@ We checked. Our Scanner gave six well-known websites a score out of 100. Some bl
 
 <div align="center">
 
-<a href="https://github.com/syahra712/doorway/raw/main/site/media/doorway-pitch.mp4" title="Watch the 3-minute pitch video">
-  <img src="docs/assets/video-poster.png" alt="Watch the Doorway pitch video (3 min 39 s)" width="85%"/>
-</a>
-
-<sub>▶ <b>Watch the 3-minute pitch</b> · 1080p with narration and subtitles</sub>
+<sub>▶ <b>The 3-minute pitch</b>, narrated with subtitles. Press play below.</sub>
 
 </div>
+
+https://github.com/user-attachments/assets/72c80cb5-72de-42e0-af54-4dd25552bc4b
+
+<div align="center"><sub>Player not loading? <a href="https://syahra712.github.io/doorway/#video">Watch it on the live site</a> or <a href="https://syahra712.github.io/doorway/media/doorway-pitch.mp4">open the MP4</a>.</sub></div>
 
 
 | | |
 |---|---|
-| 🌐 **Live site** | *Render link, added after deploy.* The landing page and an interactive **simulation**: a replay of a real recorded run of our system. |
-| 🎥 **Pitch video** | [Watch it](https://github.com/syahra712/doorway/raw/main/site/media/doorway-pitch.mp4) (3 min 39 s, narrated). Also on the live site; rendered by [`video/`](video). |
+| 🌐 **Live site** | **[syahra712.github.io/doorway](https://syahra712.github.io/doorway/)**: the landing page and an interactive **simulation**: a replay of a real recorded run of our system. |
+| 🎥 **Pitch video** | [Watch it](https://syahra712.github.io/doorway/#video) (3 min 39 s, narrated). Also on the live site; rendered by [`video/`](video). |
 | 🖥️ **Live demo (on our laptop)** | `node journey/server.mjs`, then open http://127.0.0.1:8100/?auto=1. The real system plays the whole story in one click. |
 
 ---
@@ -253,7 +253,7 @@ Any MCP client that speaks Streamable HTTP can use the café: point it at `http:
 | **Owner dashboard** | [`dashboard/`](dashboard) | Live AI bookings and agent visits | 8095 |
 | **Mesh** | [`mesh/poc/`](mesh/poc) | Request-level inference across laptops, with failover and a Gemini fallback | 8081 |
 | **Live journey** | [`journey/`](journey) | One-click live demo of the whole story | 8100 |
-| **Public site** | [`site/`](site) | Landing page and replay simulation, deployed as a static site | – |
+| **Public site** | [`site/`](site) | Landing page and replay simulation, live at [syahra712.github.io/doorway](https://syahra712.github.io/doorway/) | – |
 | **Pitch video** | [`video/`](video) | Renders the animated pitch MP4 | – |
 
 ### The 4 MCP tools
@@ -302,7 +302,7 @@ doorway/
 ├── scanner/            agent-readiness scanner
 ├── dashboard/          owner's live dashboard
 ├── journey/            one-click live demo of the whole story
-├── site/               public landing page + replay simulation (Render static site)
+├── site/               public landing page + replay simulation (GitHub Pages)
 ├── video/              animated pitch video renderer
 ├── mesh/poc/           Mesh scheduler, test gates, results, small-model tier
 ├── docs/               pitch script, how-it-works guide, build guide
