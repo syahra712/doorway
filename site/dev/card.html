@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Doorway card (source of media/og.png and media/poster.png)</title>
+<!-- Rendered with headless Chrome at 1200x630 (og.png) and 1280x720 (poster.png); see site/README.md.
+     Sized in viewport units so one page serves both. -->
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 100vw; height: 100vh; overflow: hidden; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #12151c; -webkit-font-smoothing: antialiased;
+    background:
+      radial-gradient(55% 70% at 82% 45%, rgba(245, 165, 36, .30), transparent 70%),
+      radial-gradient(40% 50% at 0% 0%, rgba(67, 56, 202, .12), transparent 70%),
+      linear-gradient(rgba(18, 21, 28, .05) 1px, transparent 1px) 0 0 / 3.6vw 3.6vw,
+      linear-gradient(90deg, rgba(18, 21, 28, .05) 1px, transparent 1px) 0 0 / 3.6vw 3.6vw,
+      #fbfaf7;
+    display: grid; grid-template-columns: 1.25fr .75fr; align-items: center; padding: 0 6vw; gap: 3vw;
+  }
+  .brand { display: flex; align-items: center; gap: 1.2vw; font-weight: 800; font-size: 2.6vw; letter-spacing: -.01em; }
+  .brand svg { width: 4vw; height: 4vw; }
+  h1 { font-size: 5.3vw; line-height: 1.02; letter-spacing: -.04em; font-weight: 820; margin: 3vh 0 3.2vh; }
+  h1 .read { color: #5a6170; text-decoration: line-through; text-decoration-color: rgba(90, 97, 112, .55); text-decoration-thickness: .07em; }
+  h1 .used { background: linear-gradient(transparent 62%, #ffd98a 62%, #ffd98a 92%, transparent 92%); }
+  .row { display: flex; gap: 1.2vw; flex-wrap: wrap; }
+  .chip { font-size: 1.55vw; font-weight: 650; background: #fff; border: 1px solid #e6e3dc; border-radius: 999px; padding: .7vw 1.4vw; box-shadow: 0 1px 2px rgba(18,21,28,.06); }
+  .chip b { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .chip .arrow { color: #f5a524; }
+  .team { margin-top: 3vh; font-size: 1.5vw; color: #5a6170; font-weight: 600; }
+  .door { width: 100%; height: auto; filter: drop-shadow(0 2vw 3vw rgba(18, 21, 28, .14)); }
+</style>
+</head>
+<body>
+  <div>
+    <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#141821"/><rect x="9" y="6" width="14" height="21" rx="1.5" fill="none" stroke="#fff" stroke-width="2"/><path d="M12 27V9.5l9-2.3V27z" fill="#f5a524"/><circle cx="18.3" cy="17" r="1.2" fill="#141821"/></svg>Doorway</div>
+    <h1>From being <span class="read">read</span> by AI to being <span class="used">used</span> by AI agents.</h1>
+    <div class="row">
+      <span class="chip">Agent-readiness <b>14</b> <span class="arrow">→</span> <b>97</b></span>
+      <span class="chip">Booked <b>DW-0001</b></span>
+    </div>
+    <p class="team">Team StellaNova · Road to DevFest Karachi 2026 Buildathon</p>
+  </div>
+  <svg class="door" viewBox="0 0 480 440" aria-hidden="true">
+    <defs>
+      <linearGradient id="l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#f5a524"/></linearGradient>
+      <linearGradient id="sp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5a524" stop-opacity=".55"/><stop offset="1" stop-color="#f5a524" stop-opacity="0"/></linearGradient>
+      <linearGradient id="d" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2b3140"/><stop offset="1" stop-color="#141821"/></linearGradient>
+    </defs>
+    <path d="M60 372h360" stroke="#d9d5cc" stroke-width="2"/>
+    <path d="M172 372 L308 372 L420 436 L60 436 Z" fill="url(#sp)"/>
+    <rect x="160" y="70" width="160" height="302" rx="6" fill="#fff" stroke="#141821" stroke-width="6"/>
+    <rect x="172" y="82" width="136" height="290" fill="url(#l)"/>
+    <path d="M172 82 L242 104 L242 392 L172 372 Z" fill="url(#d)"/>
+    <circle cx="230" cy="242" r="5" fill="#f5a524"/>
+    <rect x="300" y="18" width="164" height="38" rx="10" fill="#141821"/>
+    <text x="382" y="42" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#ffd27a">/.well-known/mcp.json</text>
+  </svg>
+</body>
+</html>

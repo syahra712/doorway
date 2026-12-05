@@ -1,0 +1,1330 @@
+{
+ "about": "Replay data for the Doorway website simulation. Captured from one complete run of journey/server.mjs (the live demo) on 127.0.0.1:8100: every event it streamed, verbatim, with its time offset (t, ms) from the start of that step. Nothing was edited except this header and brainModel.",
+ "brainModel": {
+  "id": "gemma-4-E2B-it-Q4_0.gguf",
+  "runtime": "llama.cpp llama-server on the host laptop (127.0.0.1:8081)",
+  "how": "read from the server /v1/models at recording time"
+ },
+ "recordedAt": "2026-12-05T12:58:05.144Z",
+ "source": "journey/server.mjs on 127.0.0.1:8100",
+ "steps": {
+  "agentBefore": {
+   "job": "agent-before",
+   "startedAt": "2026-12-05T12:58:05.515Z",
+   "durationMs": 5213,
+   "ok": true,
+   "events": [
+    {
+     "t": 4,
+     "event": "start",
+     "data": {
+      "job": "agent-before",
+      "command": "node agent/demo.mjs before \"<request>\"",
+      "site": "http://127.0.0.1:8093/"
+     }
+    },
+    {
+     "t": 232,
+     "event": "line",
+     "data": {
+      "text": "Doorway demo — BEFORE  (brain: local)"
+     }
+    },
+    {
+     "t": 232,
+     "event": "brain",
+     "data": {
+      "brain": "local",
+      "mode": "BEFORE"
+     }
+    },
+    {
+     "t": 233,
+     "event": "line",
+     "data": {
+      "text": "User: Book a table for 4 at Café Lahore Brew tonight at 8pm under the name Hamza."
+     }
+    },
+    {
+     "t": 233,
+     "event": "user",
+     "data": {
+      "text": "Book a table for 4 at Café Lahore Brew tonight at 8pm under the name Hamza."
+     }
+    },
+    {
+     "t": 233,
+     "event": "line",
+     "data": {
+      "text": ""
+     }
+    },
+    {
+     "t": 1486,
+     "event": "line",
+     "data": {
+      "text": "🔧 fetch_page {\"url\":\"http://127.0.0.1:8093/\"}"
+     }
+    },
+    {
+     "t": 1486,
+     "event": "call",
+     "data": {
+      "name": "fetch_page",
+      "args": {
+       "url": "http://127.0.0.1:8093/"
+      }
+     }
+    },
+    {
+     "t": 1490,
+     "event": "line",
+     "data": {
+      "text": "   ↳ Café Lahore Brew · Specialty coffee & desi breakfast in Gulberg III, Lahore Café Lahore Brew Menu Hours & location Book a table Gulberg III · Lahore Café Lahore…"
+     }
+    },
+    {
+     "t": 1490,
+     "event": "result",
+     "data": {
+      "name": "fetch_page",
+      "ok": true,
+      "text": "Café Lahore Brew · Specialty coffee & desi breakfast in Gulberg III, Lahore Café Lahore Brew Menu Hours & location Book a table Gulberg III · Lahore Café Lahore…",
+      "confirmation": null
+     }
+    },
+    {
+     "t": 5158,
+     "event": "line",
+     "data": {
+      "text": ""
+     }
+    },
+    {
+     "t": 5158,
+     "event": "line",
+     "data": {
+      "text": "Assistant: I see that Café Lahore Brew only accepts bookings by phone or WhatsApp, and the website does not have an online booking system."
+     }
+    },
+    {
+     "t": 5158,
+     "event": "line",
+     "data": {
+      "text": ""
+     }
+    },
+    {
+     "t": 5158,
+     "event": "line",
+     "data": {
+      "text": "To book a table for 4 at Café Lahore Brew tonight at 8 pm under the name Hamza, you will need to **call or WhatsApp them directly**."
+     }
+    },
+    {
+     "t": 5158,
+     "event": "line",
+     "data": {
+      "text": ""
+     }
+    },
+    {
+     "t": 5158,
+     "event": "line",
+     "data": {
+      "text": "The contact information provided is:"
+     }
+    },
+    {
+     "t": 5158,
+     "event": "line",
+     "data": {
+      "text": "*   **Phone:** +92 00 0000 0000"
+     }
+    },
+    {
+     "t": 5159,
+     "event": "line",
+     "data": {
+      "text": "*   **WhatsApp:** +92 00 0000 0000 (sample number)"
+     }
+    },
+    {
+     "t": 5159,
+     "event": "line",
+     "data": {
+      "text": ""
+     }
+    },
+    {
+     "t": 5159,
+     "event": "line",
+     "data": {
+      "text": "Please use one of these methods to make the reservation."
+     }
+    },
+    {
+     "t": 5159,
+     "event": "line",
+     "data": {
+      "text": "(4.9s)"
+     }
+    },
+    {
+     "t": 5159,
+     "event": "answer",
+     "data": {
+      "text": "I see that Café Lahore Brew only accepts bookings by phone or WhatsApp, and the website does not have an online booking system.\n\nTo book a table for 4 at Café Lahore Brew tonight at 8 pm under the name Hamza, you will need to **call or WhatsApp them directly**.\n\nThe contact information provided is:\n*   **Phone:** +92 00 0000 0000\n*   **WhatsApp:** +92 00 0000 0000 (sample number)\n\nPlease use one of these methods to make the reservation."
+     }
+    },
+    {
+     "t": 5159,
+     "event": "elapsed",
+     "data": {
+      "seconds": 4.9
+     }
+    },
+    {
+     "t": 5213,
+     "event": "done",
+     "data": {
+      "ok": true,
+      "summary": {
+       "mode": "before",
+       "brain": "local",
+       "request": "Book a table for 4 at Café Lahore Brew tonight at 8pm under the name Hamza.",
+       "tools": [],
+       "calls": [
+        {
+         "name": "fetch_page",
+         "args": {
+          "url": "http://127.0.0.1:8093/"
+         },
+         "result": "Café Lahore Brew · Specialty coffee & desi breakfast in Gulberg III, Lahore Café Lahore Brew Menu Hours & location Book a table Gulberg III · Lahore Café Lahore…",
+         "ok": true
+        }
+       ],
+       "answer": "I see that Café Lahore Brew only accepts bookings by phone or WhatsApp, and the website does not have an online booking system.\n\nTo book a table for 4 at Café Lahore Brew tonight at 8 pm under the name Hamza, you will need to **call or WhatsApp them directly**.\n\nThe contact information provided is:\n*   **Phone:** +92 00 0000 0000\n*   **WhatsApp:** +92 00 0000 0000 (sample number)\n\nPlease use one of these methods to make the reservation.",
+       "elapsed": 4.9,
+       "confirmation": null,
+       "notes": []
+      }
+     }
+    }
+   ]
+  },
+  "scanPlain": {
+   "job": "scan-plain",
+   "startedAt": "2026-12-05T12:58:10.729Z",
+   "durationMs": 258,
+   "ok": true,
+   "events": [
+    {
+     "t": 4,
+     "event": "start",
+     "data": {
+      "job": "scan-plain",
+      "command": "node scanner/scan.mjs http://127.0.0.1:8093/ --json",
+      "target": "http://127.0.0.1:8093/"
+     }
+    },
+    {
+     "t": 258,
+     "event": "done",
+     "data": {
+      "ok": true,
+      "summary": {
+       "url": "http://127.0.0.1:8093/",
+       "score": 14,
+       "grade": "Invisible to agents",
+       "mcp": null,
+       "humanOnlyChannels": [
+        "phone (tel:)",
+        "WhatsApp"
+       ],
+       "fixes": [
+        {
+         "category": "Actions",
+         "points": 12,
+         "fix": "Give agents a tool that completes the job (book_table, place_order...), not just reads info."
+        },
+        {
+         "category": "Actions",
+         "points": 10,
+         "fix": "Publish /.well-known/mcp.json pointing at an MCP endpoint (Doorway hosts one)."
+        },
+        {
+         "category": "Actions",
+         "points": 10,
+         "fix": "Run a reachable MCP server (Streamable HTTP)."
+        }
+       ],
+       "categories": [
+        {
+         "name": "Discoverability",
+         "score": 4,
+         "max": 15,
+         "checks": [
+          {
+           "label": "Page reachable",
+           "points": 4,
+           "earned": 4,
+           "pass": true,
+           "detail": "HTTP 200"
+          },
+          {
+           "label": "robots.txt present",
+           "points": 4,
+           "earned": 0,
+           "pass": false,
+           "detail": "HTTP 404"
+          },
+          {
+           "label": "Sitemap",
+           "points": 4,
+           "earned": 0,
+           "pass": false,
+           "detail": "no valid sitemap.xml"
+          },
+          {
+           "label": "Link headers / <link> to agent resources",
+           "points": 3,
+           "earned": 0,
+           "pass": false,
+           "detail": "none"
+          }
+         ]
+        },
+        {
+         "name": "Content",
+         "score": 0,
+         "max": 20,
+         "checks": [
+          {
+           "label": "schema.org JSON-LD",
+           "points": 6,
+           "earned": 0,
+           "pass": false,
+           "detail": "none"
+          },
+          {
+           "label": "Business entity with name + address/hours",
+           "points": 5,
+           "earned": 0,
+           "pass": false,
+           "detail": "no business type"
+          },
+          {
+           "label": "Markdown for agents",
+           "points": 6,
+           "earned": 0,
+           "pass": false,
+           "detail": "no /index.md or markdown variant"
+          },
+          {
+           "label": "llms.txt",
+           "points": 3,
+           "earned": 0,
+           "pass": false,
+           "detail": "HTTP 404"
+          }
+         ]
+        },
+        {
+         "name": "Bot access",
+         "score": 10,
+         "max": 15,
+         "checks": [
+          {
+           "label": "AI crawlers not blocked",
+           "points": 5,
+           "earned": 5,
+           "pass": true,
+           "detail": "no robots.txt (allowed by default)"
+          },
+          {
+           "label": "Explicit rules for AI agents",
+           "points": 5,
+           "earned": 0,
+           "pass": false,
+           "detail": "no AI user-agents named"
+          },
+          {
+           "label": "AI user-agent gets the page",
+           "points": 5,
+           "earned": 5,
+           "pass": true,
+           "detail": "HTTP 200"
+          }
+         ]
+        },
+        {
+         "name": "Actions",
+         "score": 0,
+         "max": 50,
+         "checks": [
+          {
+           "label": "MCP discovery (/.well-known/mcp.json)",
+           "points": 10,
+           "earned": 0,
+           "pass": false,
+           "detail": "HTTP 404"
+          },
+          {
+           "label": "MCP endpoint connects",
+           "points": 10,
+           "earned": 0,
+           "pass": false,
+           "detail": "no endpoint"
+          },
+          {
+           "label": "MCP lists tools",
+           "points": 8,
+           "earned": 0,
+           "pass": false,
+           "detail": "no tools"
+          },
+          {
+           "label": "Booking/order tool exists",
+           "points": 12,
+           "earned": 0,
+           "pass": false,
+           "detail": "no transactional tool"
+          },
+          {
+           "label": "Agent card or API catalog",
+           "points": 5,
+           "earned": 0,
+           "pass": false,
+           "detail": "none"
+          },
+          {
+           "label": "JSON-LD action (ReserveAction/OrderAction)",
+           "points": 5,
+           "earned": 0,
+           "pass": false,
+           "detail": "none"
+          }
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  "scanDoorway": {
+   "job": "scan-doorway",
+   "startedAt": "2026-12-05T12:58:10.987Z",
+   "durationMs": 257,
+   "ok": true,
+   "events": [
+    {
+     "t": 3,
+     "event": "start",
+     "data": {
+      "job": "scan-doorway",
+      "command": "node scanner/scan.mjs http://127.0.0.1:8094/ --json",
+      "target": "http://127.0.0.1:8094/"
+     }
+    },
+    {
+     "t": 257,
+     "event": "done",
+     "data": {
+      "ok": true,
+      "summary": {
+       "url": "http://127.0.0.1:8094/",
+       "score": 97,
+       "grade": "Agent-ready: agents can use this business",
+       "mcp": {
+        "endpoint": "http://127.0.0.1:8788/mcp",
+        "connected": true,
+        "tools": [
+         "get_business_info",
+         "get_menu",
+         "check_availability",
+         "book_table"
+        ],
+        "error": null
+       },
+       "humanOnlyChannels": [
+        "phone (tel:)",
+        "WhatsApp"
+       ],
+       "fixes": [
+        {
+         "category": "Content",
+         "points": 3,
+         "fix": "Optional: add llms.txt (low weight; few agents read it)."
+        }
+       ],
+       "categories": [
+        {
+         "name": "Discoverability",
+         "score": 15,
+         "max": 15,
+         "checks": [
+          {
+           "label": "Page reachable",
+           "points": 4,
+           "earned": 4,
+           "pass": true,
+           "detail": "HTTP 200"
+          },
+          {
+           "label": "robots.txt present",
+           "points": 4,
+           "earned": 4,
+           "pass": true,
+           "detail": "found"
+          },
+          {
+           "label": "Sitemap",
+           "points": 4,
+           "earned": 4,
+           "pass": true,
+           "detail": "/sitemap.xml"
+          },
+          {
+           "label": "Link headers / <link> to agent resources",
+           "points": 3,
+           "earned": 3,
+           "pass": true,
+           "detail": "mcp, alternate, sitemap, describedby"
+          }
+         ]
+        },
+        {
+         "name": "Content",
+         "score": 17,
+         "max": 20,
+         "checks": [
+          {
+           "label": "schema.org JSON-LD",
+           "points": 6,
+           "earned": 6,
+           "pass": true,
+           "detail": "1 node(s): CafeOrCoffeeShop"
+          },
+          {
+           "label": "Business entity with name + address/hours",
+           "points": 5,
+           "earned": 5,
+           "pass": true,
+           "detail": "CafeOrCoffeeShop"
+          },
+          {
+           "label": "Markdown for agents",
+           "points": 6,
+           "earned": 6,
+           "pass": true,
+           "detail": "/index.md"
+          },
+          {
+           "label": "llms.txt",
+           "points": 3,
+           "earned": 0,
+           "pass": false,
+           "detail": "HTTP 404"
+          }
+         ]
+        },
+        {
+         "name": "Bot access",
+         "score": 15,
+         "max": 15,
+         "checks": [
+          {
+           "label": "AI crawlers not blocked",
+           "points": 5,
+           "earned": 5,
+           "pass": true,
+           "detail": "none blocked"
+          },
+          {
+           "label": "Explicit rules for AI agents",
+           "points": 5,
+           "earned": 5,
+           "pass": true,
+           "detail": "gptbot, oai-searchbot, chatgpt-user, claudebot, claude-user, google-extended, perplexitybot, applebot-extended"
+          },
+          {
+           "label": "AI user-agent gets the page",
+           "points": 5,
+           "earned": 5,
+           "pass": true,
+           "detail": "HTTP 200"
+          }
+         ]
+        },
+        {
+         "name": "Actions",
+         "score": 50,
+         "max": 50,
+         "checks": [
+          {
+           "label": "MCP discovery (/.well-known/mcp.json)",
+           "points": 10,
+           "earned": 10,
+           "pass": true,
+           "detail": "http://127.0.0.1:8788/mcp"
+          },
+          {
+           "label": "MCP endpoint connects",
+           "points": 10,
+           "earned": 10,
+           "pass": true,
+           "detail": "doorway-cafe-lahore-brew 0.1.0"
+          },
+          {
+           "label": "MCP lists tools",
+           "points": 8,
+           "earned": 8,
+           "pass": true,
+           "detail": "4 tools: get_business_info, get_menu, check_availability, book_table"
+          },
+          {
+           "label": "Booking/order tool exists",
+           "points": 12,
+           "earned": 12,
+           "pass": true,
+           "detail": "book_table"
+          },
+          {
+           "label": "Agent card or API catalog",
+           "points": 5,
+           "earned": 5,
+           "pass": true,
+           "detail": "agent-card.json"
+          },
+          {
+           "label": "JSON-LD action (ReserveAction/OrderAction)",
+           "points": 5,
+           "earned": 5,
+           "pass": true,
+           "detail": "ReserveAction"
+          }
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  "agentAfter": {
+   "job": "agent-after",
+   "startedAt": "2026-12-05T12:58:11.246Z",
+   "durationMs": 4088,
+   "ok": true,
+   "events": [
+    {
+     "t": 3,
+     "event": "start",
+     "data": {
+      "job": "agent-after",
+      "command": "node agent/demo.mjs after \"<request>\"",
+      "site": "http://127.0.0.1:8094/"
+     }
+    },
+    {
+     "t": 239,
+     "event": "line",
+     "data": {
+      "text": "Doorway demo — AFTER  (brain: local)"
+     }
+    },
+    {
+     "t": 239,
+     "event": "brain",
+     "data": {
+      "brain": "local",
+      "mode": "AFTER"
+     }
+    },
+    {
+     "t": 239,
+     "event": "line",
+     "data": {
+      "text": "User: Book a table for 4 at Café Lahore Brew tonight at 8pm under the name Hamza."
+     }
+    },
+    {
+     "t": 239,
+     "event": "user",
+     "data": {
+      "text": "Book a table for 4 at Café Lahore Brew tonight at 8pm under the name Hamza."
+     }
+    },
+    {
+     "t": 239,
+     "event": "line",
+     "data": {
+      "text": ""
+     }
+    },
+    {
+     "t": 286,
+     "event": "line",
+     "data": {
+      "text": "Doorway found 4 agent tools: get_business_info, get_menu, check_availability, book_table"
+     }
+    },
+    {
+     "t": 286,
+     "event": "tools",
+     "data": {
+      "count": 4,
+      "names": [
+       "get_business_info",
+       "get_menu",
+       "check_availability",
+       "book_table"
+      ]
+     }
+    },
+    {
+     "t": 286,
+     "event": "line",
+     "data": {
+      "text": ""
+     }
+    },
+    {
+     "t": 1199,
+     "event": "line",
+     "data": {
+      "text": "🔧 check_availability {\"date\":\"2026-12-05\",\"party_size\":4,\"time\":\"20:00\"}"
+     }
+    },
+    {
+     "t": 1199,
+     "event": "call",
+     "data": {
+      "name": "check_availability",
+      "args": {
+       "date": "2026-12-05",
+       "party_size": 4,
+       "time": "20:00"
+      }
+     }
+    },
+    {
+     "t": 1214,
+     "event": "line",
+     "data": {
+      "text": "   ↳ {\"available\":true,\"reason\":null,\"seats_left\":20}"
+     }
+    },
+    {
+     "t": 1214,
+     "event": "result",
+     "data": {
+      "name": "check_availability",
+      "ok": true,
+      "text": "{\"available\":true,\"reason\":null,\"seats_left\":20}",
+      "confirmation": null
+     }
+    },
+    {
+     "t": 2532,
+     "event": "line",
+     "data": {
+      "text": "🔧 book_table {\"date\":\"2026-12-05\",\"name\":\"Hamza\",\"party_size\":4,\"time\":\"20:00\"}"
+     }
+    },
+    {
+     "t": 2532,
+     "event": "call",
+     "data": {
+      "name": "book_table",
+      "args": {
+       "date": "2026-12-05",
+       "name": "Hamza",
+       "party_size": 4,
+       "time": "20:00"
+      }
+     }
+    },
+    {
+     "t": 2541,
+     "event": "line",
+     "data": {
+      "text": "   ↳ {\"booked\":true,\"confirmation\":\"DW-0001\",\"date\":\"2026-12-05\",\"time\":\"20:00\",\"party_size\":4,\"name\":\"Hamza\"}"
+     }
+    },
+    {
+     "t": 2541,
+     "event": "result",
+     "data": {
+      "name": "book_table",
+      "ok": true,
+      "text": "{\"booked\":true,\"confirmation\":\"DW-0001\",\"date\":\"2026-12-05\",\"time\":\"20:00\",\"party_size\":4,\"name\":\"Hamza\"}",
+      "confirmation": "DW-0001"
+     }
+    },
+    {
+     "t": 4066,
+     "event": "line",
+     "data": {
+      "text": ""
+     }
+    },
+    {
+     "t": 4066,
+     "event": "line",
+     "data": {
+      "text": "Assistant: Your table for 4 at Café Lahore Brew tonight, December 5th, 2026, at 8:00 PM under the name Hamza has been successfully booked. Your confirmation number is DW-0001."
+     }
+    },
+    {
+     "t": 4066,
+     "event": "line",
+     "data": {
+      "text": "(3.8s)"
+     }
+    },
+    {
+     "t": 4066,
+     "event": "answer",
+     "data": {
+      "text": "Your table for 4 at Café Lahore Brew tonight, December 5th, 2026, at 8:00 PM under the name Hamza has been successfully booked. Your confirmation number is DW-0001."
+     }
+    },
+    {
+     "t": 4066,
+     "event": "elapsed",
+     "data": {
+      "seconds": 3.8
+     }
+    },
+    {
+     "t": 4087,
+     "event": "done",
+     "data": {
+      "ok": true,
+      "summary": {
+       "mode": "after",
+       "brain": "local",
+       "request": "Book a table for 4 at Café Lahore Brew tonight at 8pm under the name Hamza.",
+       "tools": [
+        "get_business_info",
+        "get_menu",
+        "check_availability",
+        "book_table"
+       ],
+       "calls": [
+        {
+         "name": "check_availability",
+         "args": {
+          "date": "2026-12-05",
+          "party_size": 4,
+          "time": "20:00"
+         },
+         "result": "{\"available\":true,\"reason\":null,\"seats_left\":20}",
+         "ok": true
+        },
+        {
+         "name": "book_table",
+         "args": {
+          "date": "2026-12-05",
+          "name": "Hamza",
+          "party_size": 4,
+          "time": "20:00"
+         },
+         "result": "{\"booked\":true,\"confirmation\":\"DW-0001\",\"date\":\"2026-12-05\",\"time\":\"20:00\",\"party_size\":4,\"name\":\"Hamza\"}",
+         "ok": true
+        }
+       ],
+       "answer": "Your table for 4 at Café Lahore Brew tonight, December 5th, 2026, at 8:00 PM under the name Hamza has been successfully booked. Your confirmation number is DW-0001.",
+       "elapsed": 3.8,
+       "confirmation": "DW-0001",
+       "notes": [],
+       "dashboard": {
+        "ids": [
+         "DW-0001"
+        ],
+        "bookings_total": 1,
+        "agent_visits": 2,
+        "has_confirmation": true
+       }
+      }
+     }
+    }
+   ]
+  },
+  "hood": {
+   "job": "hood",
+   "startedAt": "2026-12-05T12:58:15.338Z",
+   "durationMs": 24,
+   "ok": true,
+   "events": [
+    {
+     "t": 7,
+     "event": "start",
+     "data": {
+      "job": "hood",
+      "command": "MCP tools/list on http://127.0.0.1:8788/mcp; read bookings.json and agent-calls.jsonl from this run's temp data dir"
+     }
+    },
+    {
+     "t": 24,
+     "event": "done",
+     "data": {
+      "ok": true,
+      "summary": {
+       "mcpUrl": "http://127.0.0.1:8788/mcp",
+       "tools": [
+        {
+         "name": "get_business_info",
+         "description": "Name, address, opening hours and booking rules for Café Lahore Brew.",
+         "fields": []
+        },
+        {
+         "name": "get_menu",
+         "description": "Menu items and prices (PKR) at Café Lahore Brew.",
+         "fields": []
+        },
+        {
+         "name": "check_availability",
+         "description": "Check whether Café Lahore Brew has a table for a party at a date and time.",
+         "fields": [
+          {
+           "name": "date",
+           "type": "string",
+           "required": true,
+           "description": "Date in YYYY-MM-DD (Asia/Karachi)"
+          },
+          {
+           "name": "time",
+           "type": "string",
+           "required": true,
+           "description": "24-hour time HH:MM, e.g. 20:00"
+          },
+          {
+           "name": "party_size",
+           "type": "integer",
+           "required": true,
+           "description": "Number of guests"
+          }
+         ]
+        },
+        {
+         "name": "book_table",
+         "description": "Book a table at Café Lahore Brew. Check availability first.",
+         "fields": [
+          {
+           "name": "date",
+           "type": "string",
+           "required": true,
+           "description": "Date in YYYY-MM-DD (Asia/Karachi)"
+          },
+          {
+           "name": "time",
+           "type": "string",
+           "required": true,
+           "description": "24-hour time HH:MM, e.g. 20:00"
+          },
+          {
+           "name": "party_size",
+           "type": "integer",
+           "required": true,
+           "description": "Number of guests"
+          },
+          {
+           "name": "name",
+           "type": "string",
+           "required": true,
+           "description": "Name for the booking"
+          },
+          {
+           "name": "phone",
+           "type": "string",
+           "required": false,
+           "description": "Contact number, if the guest gave one"
+          }
+         ]
+        }
+       ],
+       "bookings": [
+        {
+         "id": "DW-0001",
+         "business": "cafe-lahore-brew",
+         "date": "2026-12-05",
+         "time": "20:00",
+         "party_size": 4,
+         "name": "Hamza",
+         "status": "confirmed",
+         "source": "ai-agent",
+         "agent": "doorway-demo-agent (local)",
+         "created_at": "2026-12-05T12:58:13.783Z"
+        }
+       ],
+       "callLog": {
+        "total": 2,
+        "last": [
+         "{\"at\":\"2026-12-05T12:58:12.453Z\",\"business\":\"cafe-lahore-brew\",\"tool\":\"check_availability\",\"args\":{\"date\":\"2026-12-05\",\"time\":\"20:00\",\"party_size\":4},\"ok\":true,\"agent\":\"doorway-demo-agent (local)\"}",
+         "{\"at\":\"2026-12-05T12:58:13.785Z\",\"business\":\"cafe-lahore-brew\",\"tool\":\"book_table\",\"args\":{\"date\":\"2026-12-05\",\"time\":\"20:00\",\"party_size\":4},\"ok\":true,\"agent\":\"doorway-demo-agent (local)\"}"
+        ]
+       }
+      }
+     }
+    }
+   ]
+  },
+  "mesh": {
+   "job": "mesh",
+   "startedAt": "2026-12-05T12:58:15.362Z",
+   "durationMs": 1315,
+   "ok": true,
+   "events": [
+    {
+     "t": 5,
+     "event": "start",
+     "data": {
+      "job": "mesh",
+      "command": "python3 journey/mesh_trace.py   (imports mesh/poc/scheduler.py, calls its ask())"
+     }
+    },
+    {
+     "t": 156,
+     "event": "mesh",
+     "data": {
+      "type": "laptops",
+      "names": [
+       "m5",
+       "m4-offline"
+      ],
+      "gemini_fallback": false
+     }
+    },
+    {
+     "t": 156,
+     "event": "mesh",
+     "data": {
+      "type": "request",
+      "request": 1,
+      "first_choice": "m5",
+      "skipping_cooldown": []
+     }
+    },
+    {
+     "t": 633,
+     "event": "mesh",
+     "data": {
+      "type": "attempt",
+      "request": 1,
+      "backend": "m5",
+      "ok": true,
+      "seconds": 0.48
+     }
+    },
+    {
+     "t": 633,
+     "event": "mesh",
+     "data": {
+      "type": "result",
+      "request": 1,
+      "ok": true,
+      "backend": "m5",
+      "seconds": 0.48,
+      "tokens_per_s": 43.2,
+      "text": "Karak Chai is a traditional and flavorful milky tea that is a staple at Lahore cafes."
+     }
+    },
+    {
+     "t": 633,
+     "event": "mesh",
+     "data": {
+      "type": "request",
+      "request": 2,
+      "first_choice": "m4-offline",
+      "skipping_cooldown": []
+     }
+    },
+    {
+     "t": 633,
+     "event": "mesh",
+     "data": {
+      "type": "attempt",
+      "request": 2,
+      "backend": "m4-offline",
+      "ok": false,
+      "seconds": 0,
+      "error": "URLError: <urlopen error [Errno 61] Connection refused>"
+     }
+    },
+    {
+     "t": 1295,
+     "event": "mesh",
+     "data": {
+      "type": "attempt",
+      "request": 2,
+      "backend": "m5",
+      "ok": true,
+      "seconds": 0.66
+     }
+    },
+    {
+     "t": 1295,
+     "event": "mesh",
+     "data": {
+      "type": "result",
+      "request": 2,
+      "ok": true,
+      "backend": "m5",
+      "seconds": 0.66,
+      "tokens_per_s": 36.5,
+      "text": "Karak Chai is a rich and flavorful milk tea popular at Lahore cafes, often featuring spices or flavor infusions."
+     }
+    },
+    {
+     "t": 1295,
+     "event": "mesh",
+     "data": {
+      "type": "summary",
+      "answered": 2,
+      "total": 2,
+      "by": {
+       "m5": 2
+      },
+      "seconds": 1.14
+     }
+    },
+    {
+     "t": 1314,
+     "event": "done",
+     "data": {
+      "ok": true,
+      "summary": {
+       "type": "summary",
+       "answered": 2,
+       "total": 2,
+       "by": {
+        "m5": 2
+       },
+       "seconds": 1.14,
+       "events": [
+        {
+         "type": "laptops",
+         "names": [
+          "m5",
+          "m4-offline"
+         ],
+         "gemini_fallback": false
+        },
+        {
+         "type": "request",
+         "request": 1,
+         "first_choice": "m5",
+         "skipping_cooldown": []
+        },
+        {
+         "type": "attempt",
+         "request": 1,
+         "backend": "m5",
+         "ok": true,
+         "seconds": 0.48
+        },
+        {
+         "type": "result",
+         "request": 1,
+         "ok": true,
+         "backend": "m5",
+         "seconds": 0.48,
+         "tokens_per_s": 43.2,
+         "text": "Karak Chai is a traditional and flavorful milky tea that is a staple at Lahore cafes."
+        },
+        {
+         "type": "request",
+         "request": 2,
+         "first_choice": "m4-offline",
+         "skipping_cooldown": []
+        },
+        {
+         "type": "attempt",
+         "request": 2,
+         "backend": "m4-offline",
+         "ok": false,
+         "seconds": 0,
+         "error": "URLError: <urlopen error [Errno 61] Connection refused>"
+        },
+        {
+         "type": "attempt",
+         "request": 2,
+         "backend": "m5",
+         "ok": true,
+         "seconds": 0.66
+        },
+        {
+         "type": "result",
+         "request": 2,
+         "ok": true,
+         "backend": "m5",
+         "seconds": 0.66,
+         "tokens_per_s": 36.5,
+         "text": "Karak Chai is a rich and flavorful milk tea popular at Lahore cafes, often featuring spices or flavor infusions."
+        },
+        {
+         "type": "summary",
+         "answered": 2,
+         "total": 2,
+         "by": {
+          "m5": 2
+         },
+         "seconds": 1.14
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ },
+ "reset": {
+  "status": 200
+ },
+ "status": {
+  "runId": 3,
+  "ready": true,
+  "brain": "local",
+  "request": "Book a table for 4 at Café Lahore Brew tonight at 8pm under the name Hamza.",
+  "startedAt": "2026-12-05T12:58:05.508Z",
+  "urls": {
+   "site": "http://127.0.0.1:8093/",
+   "doorwaySite": "http://127.0.0.1:8094/",
+   "dashboard": "http://127.0.0.1:8098/?theme=light",
+   "mcp": "http://127.0.0.1:8788/mcp"
+  },
+  "services": [
+   {
+    "name": "mcp",
+    "label": "Doorway MCP runtime",
+    "port": 8788,
+    "running": true
+   },
+   {
+    "name": "site",
+    "label": "Café site (plain)",
+    "port": 8093,
+    "running": true
+   },
+   {
+    "name": "doorwaySite",
+    "label": "Café site (Doorway on)",
+    "port": 8094,
+    "running": true
+   },
+   {
+    "name": "dashboard",
+    "label": "Owner dashboard",
+    "port": 8098,
+    "running": true
+   }
+  ],
+  "mesh": {
+   "backends": [
+    "m5",
+    "m4-offline"
+   ]
+  }
+ },
+ "sign": {
+  "url": "/.well-known/mcp.json",
+  "status": 200,
+  "contentType": "application/json",
+  "body": {
+   "name": "Café Lahore Brew",
+   "description": "Agent actions for Café Lahore Brew: info, menu, availability and table booking.",
+   "endpoint": "http://127.0.0.1:8788/mcp",
+   "transport": "streamable-http",
+   "servers": [
+    {
+     "name": "doorway-cafe-lahore-brew",
+     "url": "http://127.0.0.1:8788/mcp",
+     "transport": "streamable-http"
+    }
+   ],
+   "provider": {
+    "name": "Doorway"
+   }
+  }
+ },
+ "dashboardState": {
+  "business": {
+   "id": "cafe-lahore-brew",
+   "name": "Café Lahore Brew",
+   "description": "Specialty coffee and desi breakfast café in Gulberg III, Lahore.",
+   "address": "Main Boulevard, Gulberg III, Lahore",
+   "timezone": "Asia/Karachi",
+   "hours": {
+    "open": "12:00",
+    "close": "23:00",
+    "last_booking": "22:00"
+   }
+  },
+  "today": "2026-12-05",
+  "bookings": [
+   {
+    "id": "DW-0001",
+    "business": "cafe-lahore-brew",
+    "date": "2026-12-05",
+    "time": "20:00",
+    "party_size": 4,
+    "name": "Hamza",
+    "status": "confirmed",
+    "source": "ai-agent",
+    "agent": "doorway-demo-agent (local)",
+    "created_at": "2026-12-05T12:58:13.783Z"
+   }
+  ],
+  "calls": [
+   {
+    "at": "2026-12-05T12:58:13.785Z",
+    "business": "cafe-lahore-brew",
+    "tool": "book_table",
+    "args": {
+     "date": "2026-12-05",
+     "time": "20:00",
+     "party_size": 4
+    },
+    "ok": true,
+    "agent": "doorway-demo-agent (local)"
+   },
+   {
+    "at": "2026-12-05T12:58:12.453Z",
+    "business": "cafe-lahore-brew",
+    "tool": "check_availability",
+    "args": {
+     "date": "2026-12-05",
+     "time": "20:00",
+     "party_size": 4
+    },
+    "ok": true,
+    "agent": "doorway-demo-agent (local)"
+   }
+  ],
+  "stats": {
+   "agent_visits": 2,
+   "bookings_today": 1,
+   "bookings_total": 1,
+   "guests_total": 4,
+   "success_rate": 100,
+   "by_tool": {
+    "check_availability": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0
+    },
+    "book_table": {
+     "calls": 1,
+     "ok": 1,
+     "failed": 0
+    }
+   }
+  },
+  "error": null
+ },
+ "totalMs": 11533
+}

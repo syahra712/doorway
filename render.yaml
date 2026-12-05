@@ -1,0 +1,30 @@
+# Render Blueprint: the public Doorway website as a free Render Static Site.
+# Plain files from ./site; nothing is built (buildCommand is required by Render, so it is a no-op).
+services:
+  - type: web
+    name: doorway
+    runtime: static
+    buildCommand: echo ok
+    staticPublishPath: ./site
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
+      - path: /*
+        name: Permissions-Policy
+        value: camera=(), microphone=(), geolocation=()
+      - path: /*
+        name: Content-Security-Policy
+        value: "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; frame-src 'self'; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'self'"
+      - path: /media/*
+        name: Cache-Control
+        value: public, max-age=604800
+      - path: /data/*
+        name: Cache-Control
+        value: public, max-age=300
